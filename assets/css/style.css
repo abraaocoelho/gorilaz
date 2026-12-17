@@ -7,7 +7,7 @@ a{color:inherit}
 h1,h2,h3{font-family:"Bebas Neue",Impact,sans-serif;letter-spacing:1px;line-height:1}
 h2{font-size:clamp(2.4rem,6vw,3.6rem);margin-bottom:1rem}
 h2 span,h1 span{color:var(--ouro)}
-.topo{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;padding:.7rem 5vw;background:rgba(18,10,11,.92);backdrop-filter:blur(6px);border-bottom:3px solid var(--ouro)}
+.topo{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;padding:.7rem 5vw;background:rgba(18,10,11,.96);border-bottom:3px solid var(--ouro)}
 .marca{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-family:"Bebas Neue";font-size:1.8rem;color:var(--ouro)}
 .marca img{border-radius:50%}
 .hero{position:relative;display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:2rem;padding:4rem 5vw;min-height:85vh;background:radial-gradient(circle at 75% 50%,#a3192b 0,var(--vinho) 45%,var(--vinho2) 100%)}
@@ -163,3 +163,28 @@ button.btn{border:0;cursor:pointer;font-family:inherit}
   .topo .nav-lugar{justify-content:flex-end}
   .topo .nav:not(.flutuante){display:none}
 }
+/* CAV New Orleans */
+:root{--roxo:#3d1d5c;--roxo2:#6a2a8a;--verde:#1f7a3a}
+.evento.destaque{position:relative;overflow:hidden;background:linear-gradient(160deg,var(--vinho) 0%,var(--vinho2) 55%,var(--roxo) 100%)}
+.cav-selo{position:absolute;top:1rem;right:1rem;width:clamp(80px,12vw,120px);height:auto;opacity:.9;transform:rotate(-12deg)}
+.evento.destaque h3{padding-right:120px}
+.modal-cav{width:min(94vw,560px)}
+.modal-cav .modal-box{overflow:hidden;padding-top:3rem;padding-bottom:0;border-top:0;border:2px solid var(--ouro);background:linear-gradient(170deg,var(--vinho) 0%,var(--vinho2) 40%,var(--roxo) 80%,var(--roxo2) 100%)}
+.modal-cav .modal-box>*{position:relative;z-index:1}
+.cav-arco{position:absolute!important;top:-6px;left:50%;transform:translateX(-50%);width:70%;opacity:.55;z-index:0!important;pointer-events:none}
+.cav-fdl{position:absolute!important;right:-40px;top:35%;width:220px;opacity:.12;z-index:0!important;pointer-events:none}
+.cav-head{display:flex;align-items:center;gap:1rem}
+.cav-head img{width:96px;height:auto;flex-shrink:0;transform:rotate(-10deg)}
+.cav-tema{font-weight:800;text-transform:uppercase;letter-spacing:2px;font-size:.75rem;color:#c9a2ff}
+.modal-cav .line b{color:var(--ouro)}
+.modal-cav .line li{border-bottom-color:rgba(201,162,255,.35)}
+.modal-cav .atracao{background:rgba(61,29,92,.7);border:1px solid rgba(245,184,33,.4)}
+.modal-cav .atracao .skeleton{background:linear-gradient(100deg,#3d1d5c 30%,#6a2a8a 50%,#3d1d5c 70%);background-size:300% 100%}
+.cav-casinha{display:block;width:62%;max-width:300px;margin:1.5rem auto -4px;filter:drop-shadow(0 6px 20px rgba(0,0,0,.4))}
+.cav-grade{height:38px;margin:0 -1.5rem;background:url(../img/cav/grade.webp?v=6) repeat-x bottom/auto 38px,linear-gradient(90deg,var(--roxo),var(--verde),var(--ouro))}
+@media (max-width:700px){.cav-head img{width:72px}.evento.destaque h3{padding-right:90px}}
+.linha{background:transparent}
+.modal{overflow-y:auto}
+.modal-cav .modal-box>.fechar{position:absolute;z-index:3}
+.cav-arco{opacity:.22}
+button.btn.linha{border:2px solid var(--ouro)}
