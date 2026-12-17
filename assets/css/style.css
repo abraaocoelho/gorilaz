@@ -64,3 +64,13 @@ h2 span,h1 span{color:var(--ouro)}
   .bloco{padding:3.5rem 6vw}
   .card-mascote{max-width:280px}
 }
+button.btn{border:0;cursor:pointer;font-family:inherit}
+.modal{border:0;padding:0;background:transparent;margin:auto;width:min(92vw,460px)}
+.modal::backdrop{background:rgba(0,0,0,.7)}
+.modal-box{position:relative;background:linear-gradient(160deg,var(--vinho),var(--vinho2));color:var(--creme);border-top:6px solid var(--ouro);border-radius:20px;padding:2rem 1.5rem}
+.modal-box h3{font-size:2.2rem;color:var(--ouro);margin-bottom:.5rem}
+.fechar{position:absolute;top:.6rem;right:1rem;background:none;border:0;color:var(--ouro);font-size:2rem;cursor:pointer}
+.lista-com{list-style:none;margin-top:1rem;display:grid;gap:.8rem}
+.lista-com li{display:flex;justify-content:space-between;align-items:center;gap:.8rem;flex-wrap:wrap;background:rgba(0,0,0,.25);padding:.8rem 1rem;border-radius:14px}
+.lista-com span{display:flex;flex-direction:column}
+.zap{background:#25d366;color:#08210f;padding:.6rem 1rem;font-size:.8rem}

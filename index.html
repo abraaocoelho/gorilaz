@@ -66,7 +66,7 @@
       <h3>CAV 2027</h3>
       <p>A Gorilaz vai pra Copa das Atléticas nos Vales. Quatro dias de competição, festa e torcida.</p>
       <p><b>PACOTE COMPLETO</b> à venda, com opção de parcelamento no Pix.</p>
-      <a class="btn ouro" href="https://www.instagram.com/atletica.gorilaz/" target="_blank" rel="noopener">Garantir meu pacote</a>
+      <button class="btn ouro" type="button" onclick="document.getElementById('comissarios').showModal()">Garantir meu pacote</button>
     </article>
   </div>
 </section>
@@ -96,6 +96,14 @@
   <p>A.A.A.U. Gorilaz · Faculdade Anhanguera de Ipatinga (MG)</p>
   <p><a href="https://www.instagram.com/atletica.gorilaz/" target="_blank" rel="noopener">Instagram @atletica.gorilaz</a></p>
 </footer>
+<dialog id="comissarios" class="modal" onclick="if(event.target===this)this.close()">
+  <div class="modal-box">
+    <button class="fechar" type="button" aria-label="Fechar" onclick="this.closest('dialog').close()">×</button>
+    <h3>Pacote CAV 2027</h3>
+    <p>Fala com um dos nossos comissários e garante o seu:</p>
+    <ul class="lista-com"><li><span><b>Abraão</b>(31) 9 9128-4437</span><a class="btn zap" href="https://wa.me/5531991284437?text=Quero%20comprar%20Pacote%20da%20CAV" target="_blank" rel="noopener">Chamar no WhatsApp</a></li><li><span><b>Andy</b>(31) 9 9363-6484</span><a class="btn zap" href="https://wa.me/5531993636484?text=Quero%20comprar%20Pacote%20da%20CAV" target="_blank" rel="noopener">Chamar no WhatsApp</a></li><li><span><b>Gabriele</b>(31) 9 7238-2328</span><a class="btn zap" href="https://wa.me/5531972382328?text=Quero%20comprar%20Pacote%20da%20CAV" target="_blank" rel="noopener">Chamar no WhatsApp</a></li></ul>
+  </div>
+</dialog>
 <script>document.querySelectorAll('.nav a').forEach(a=>a.onclick=()=>document.body.classList.remove('menu-aberto'))</script>
 </body>
 </html>
