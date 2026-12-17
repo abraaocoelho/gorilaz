@@ -13,7 +13,7 @@ document.querySelectorAll('.letras,.fade').forEach(el=>obs.observe(el));
 
 // Menu que vira barra flutuante embaixo
 const nav=document.getElementById('nav'),lugar=document.getElementById('navLugar');
-new IntersectionObserver(([e])=>{nav.classList.toggle('flutuante',!e.isIntersecting&&e.boundingClientRect.top<0)}).observe(lugar);
+const hero=document.getElementById('inicio');function navCheck(){nav.classList.toggle('flutuante',innerWidth<=900||hero.getBoundingClientRect().bottom<0)}addEventListener('scroll',navCheck,{passive:true});addEventListener('resize',navCheck);navCheck();
 
 // Carrossel infinito
 const trilho=document.getElementById('trilho');let ocupado=false;
