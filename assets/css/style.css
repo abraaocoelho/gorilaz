@@ -204,7 +204,8 @@ body:has(dialog[open]) .nav{opacity:0;pointer-events:none}
 @media (max-width:900px){.escudo{max-width:320px;order:-1}}
 @media (prefers-reduced-motion:reduce){.escudo::after{animation:none}}
 /* chuva de banana da terra */
-.chuva{position:fixed;inset:0;pointer-events:none;z-index:15;overflow:hidden}
+.chuva{position:fixed;inset:0;pointer-events:none;z-index:1;overflow:hidden}
+main section>*,.rodape>*{position:relative;z-index:2}
 .chuva i{position:absolute;top:-60px;width:var(--s);height:var(--s);background:url(../img/banana.svg) center/contain no-repeat;opacity:.75;animation:cai var(--d) linear var(--a) infinite}
 @keyframes cai{to{transform:translate(var(--x),calc(100vh + 80px)) rotate(var(--r))}}
 body:has(dialog[open]) .chuva{display:none}
