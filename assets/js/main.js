@@ -38,3 +38,7 @@ trilho.addEventListener('click',e=>{
   if(trilho.dataset.arrastou)return;const img=e.target.closest('.produto:not(.vazio)')?.querySelector('img');if(!img)return;
   const z=document.getElementById('zoomImg');z.src=img.src;z.alt=img.alt;document.getElementById('zoom').showModal();
 });
+
+// Reflexo do escudo segue o mouse
+const esc=document.getElementById('escudo');
+if(esc)esc.addEventListener('pointermove',e=>{const r=esc.getBoundingClientRect();esc.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');esc.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%')});
