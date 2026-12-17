@@ -51,7 +51,10 @@ b.style.cssText=`left:${r()*100}%;--s:${34+r()*26}px;--d:${9+r()*9}s;--a:${-r()*
 document.body.appendChild(c)})();
 
 // Menu acompanha a seção atual
-(()=>{const links=[...nav.querySelectorAll('a:not(.nav-cav)')];const secs=links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+(()=>{const links=[...nav.querySelectorAll('a')];const secs=links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
 let atual=null;function marcar(){const y=innerHeight*.35;let s=null;for(const sec of secs){if(sec.getBoundingClientRect().top<=y)s=sec}
 if(s===atual)return;atual=s;links.forEach(a=>{const on=s&&a.getAttribute('href')==='#'+s.id;a.classList.toggle('ativo',on);if(on&&nav.scrollWidth>nav.clientWidth)nav.scrollTo({left:a.offsetLeft-nav.clientWidth/2+a.offsetWidth/2,behavior:'smooth'})})}
 addEventListener('scroll',marcar,{passive:true});marcar()})();
+
+// Eventos <-> CAV 2027 a cada 5s
+(()=>{const ev=document.getElementById('navEv');if(ev)setInterval(()=>ev.classList.toggle('cav'),5000)})();
