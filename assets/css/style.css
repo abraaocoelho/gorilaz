@@ -199,7 +199,7 @@ body:has(dialog[open]) .nav{opacity:0;pointer-events:none}
 /* escudo 2D com reflexo leve */
 .escudo{position:relative;justify-self:center;width:100%;max-width:460px;aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 0 0 6px var(--ouro);--mx:30%;--my:20%}
 .escudo .hero-img{max-width:100%;box-shadow:none;border-radius:50%}
-.escudo::after{content:"";position:absolute;inset:0;border-radius:50%;pointer-events:none;mix-blend-mode:soft-light;background:radial-gradient(circle at var(--mx) var(--my),rgba(255,255,255,.35),transparent 45%),linear-gradient(115deg,transparent 35%,rgba(255,255,255,.18) 48%,transparent 60%);background-size:100% 100%,250% 100%;animation:reflexo 6s ease-in-out infinite}
+.escudo::after{content:"";position:absolute;inset:0;border-radius:50%;pointer-events:none;mix-blend-mode:soft-light;background:radial-gradient(circle at var(--mx) var(--my),rgba(255,255,255,.56),transparent 45%),linear-gradient(115deg,transparent 35%,rgba(255,255,255,.29) 48%,transparent 60%);background-size:100% 100%,250% 100%;animation:reflexo 6s ease-in-out infinite}
 @keyframes reflexo{0%,100%{background-position:0 0,120% 0}50%{background-position:0 0,-20% 0}}
 @media (max-width:900px){.escudo{max-width:320px;order:-1}}
 @media (prefers-reduced-motion:reduce){.escudo::after{animation:none}}
