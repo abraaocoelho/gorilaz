@@ -224,3 +224,9 @@ body:has(dialog[open]) .chuva{display:none}
   .nav.flutuante a{flex:0 0 auto;scroll-snap-align:start;padding:.55rem .9rem;font-size:.82rem}
   .nav.flutuante a.nav-cav{order:-1}
 }
+/* rolagem do menu para acima do titulo */
+
+section[id],article[id]{scroll-margin-top:50px}
+/* texto da data da CAV nao passa por cima do selo */
+.evento.destaque .data{padding-right:130px}
+@media (max-width:700px){.evento.destaque .data{padding-right:95px;font-size:.78rem}}
