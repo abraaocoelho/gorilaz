@@ -230,3 +230,5 @@ section[id],article[id]{scroll-margin-top:50px}
 /* texto da data da CAV nao passa por cima do selo */
 .evento.destaque .data{padding-right:130px}
 @media (max-width:700px){.evento.destaque .data{padding-right:95px;font-size:.78rem}}
+.cav-casinha{width:calc(100% + 3rem);max-width:none;margin:1.5rem -1.5rem 0;filter:none;display:block;aspect-ratio:1277/1231;object-fit:cover}
+.cav-casinha{-webkit-mask-image:linear-gradient(transparent,#000 14%);mask-image:linear-gradient(transparent,#000 14%)}
