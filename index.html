@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Atlética Gorilaz | Anhanguera Ipatinga</title>
-<meta name="description" content="A.A.A.U. Gorilaz, a atlética da Faculdade Anhanguera de Ipatinga (MG). Eventos, esporte, CAV 2027 e comunidade.">
+<meta name="description" content="A.A.A.U. Gorilaz, a atlética da Faculdade Anhanguera de Ipatinga (MG). Nós somos um bando de loucos.">
 <meta name="theme-color" content="#7a0f1c">
 <link rel="icon" href="assets/img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,87 +15,102 @@
 <body>
 <header class="topo">
   <a href="#inicio" class="marca"><img src="assets/img/logo.webp" alt="Escudo da Gorilaz" width="44" height="44"><span>GORILAZ</span></a>
-  <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.body.classList.toggle('menu-aberto'))">☰</button>
-  <nav class="nav">
-    <a href="#sobre">Sobre</a><a href="#eventos">Eventos</a><a href="#cav">CAV 2027</a><a href="#diretoria">Diretoria</a><a href="#associe">Faça parte</a>
-  </nav>
+  <a class="topo-insta" href="https://www.instagram.com/atletica.gorilaz/" target="_blank" rel="noopener">@atletica.gorilaz</a>
 </header>
 
 <main>
 <section id="inicio" class="hero">
   <div class="hero-txt">
     <p class="tag">A.A.A.U. Gorilaz · Anhanguera Ipatinga</p>
-    <h1>Aqui a selva<br><span>é nossa.</span></h1>
-    <p>A atlética da Faculdade Anhanguera de Ipatinga. Esporte, festa e gente que veste a camisa de verdade.</p>
-    <div class="ctas">
-      <a class="btn ouro" href="https://www.instagram.com/atletica.gorilaz/" target="_blank" rel="noopener">Segue no Insta</a>
-      <a class="btn linha" href="#eventos">Ver eventos</a>
+    <h1 class="letras">Nós somos um bando de loucos</h1>
+    <p class="fade">A atlética da Faculdade Anhanguera de Ipatinga. Esporte, festa e gente que veste a camisa de verdade.</p>
+    <div class="ctas fade">
+      <a class="btn ouro" href="#cav">Bora pra CAV</a>
+      <a class="btn linha" href="https://www.instagram.com/atletica.gorilaz/" target="_blank" rel="noopener">Segue no Insta</a>
     </div>
   </div>
-  <img class="hero-img" src="assets/img/logo.webp" alt="Escudo oficial da Atlética Gorilaz" width="900" height="900">
+  <img class="hero-img fade" src="assets/img/logo.webp" alt="Escudo oficial da Atlética Gorilaz" width="900" height="900">
+  <div class="nav-lugar" id="navLugar">
+    <nav class="nav" id="nav" aria-label="Menu principal">
+      <a href="#sobre">Sobre</a><a href="#eventos">Eventos</a><a href="#cav">CAV 2027</a><a href="#produtos">Produtos</a><a href="#diretoria">Diretoria</a><a href="#associe">Faça parte</a>
+    </nav>
+  </div>
 </section>
+
+<div class="faixa" aria-hidden="true"><div>LOUCOS POR TI, GORILAZ ★ NÓS SOMOS UM BANDO DE LOUCOS ★ LOUCOS POR TI, GORILAZ ★ NÓS SOMOS UM BANDO DE LOUCOS ★ LOUCOS POR TI, GORILAZ ★ NÓS SOMOS UM BANDO DE LOUCOS ★ </div></div>
 
 <section id="sobre" class="bloco">
   <div class="duas">
-    <div class="card-mascote"><img src="assets/img/mascote-bracos-cruzados.webp" alt="Mascote Gorilaz de braços cruzados" loading="lazy" width="900" height="900"></div>
+    <div class="card-mascote fade"><img src="assets/img/mascote-bracos-cruzados.webp" alt="Mascote Gorilaz de braços cruzados" loading="lazy" width="900" height="900"></div>
     <div>
-      <h2>Quem é a <span>Gorilaz</span></h2>
-      <p>A Associação Atlética Acadêmica Universitária Gorilaz representa os alunos da Faculdade Anhanguera de Ipatinga (MG). Somos uma associação sem fins econômicos, feita por estudantes e para estudantes.</p>
-      <p>A gente existe pra juntar a galera: no esporte, nas competições, nas festas e na integração entre cursos. Atlética é pertencimento, e o bando só cresce.</p>
-      <ul class="pilares"><li>Esporte</li><li>Eventos</li><li>Integração</li><li>Produtos oficiais</li></ul>
+      <h2 class="letras">Quem é a Gorilaz</h2>
+      <p class="fade">A Associação Atlética Acadêmica Universitária Gorilaz representa os alunos da Faculdade Anhanguera de Ipatinga (MG). Somos uma associação sem fins econômicos, feita por estudantes e para estudantes.</p>
+      <p class="fade">A gente existe pra juntar a galera: no esporte, nas competições, nas festas e na integração entre cursos. Atlética é pertencimento, e o bando só cresce.</p>
+      <ul class="pilares fade"><li>Esporte</li><li>Eventos</li><li>Integração</li><li>Produtos oficiais</li></ul>
     </div>
   </div>
 </section>
 
 <section id="eventos" class="bloco escuro">
-  <h2>Próximos <span>rolês</span></h2>
+  <h2 class="letras">Próximos rolês</h2>
   <div class="grade">
-    <article class="evento">
-      <p class="data">20/03 · 16h30 às 00h</p>
-      <h3>Calourada Sunset</h3>
-      <p>Recepção dos calouros do jeito certo: do pôr do sol até meia-noite.</p>
-      <ul class="line">
-        <li><b>16h30</b> DJs de eletrônica</li>
-        <li><b>18h30</b> Pagode</li>
-        <li><b>20h</b> DJs de funk até 00h</li>
-      </ul>
-      <a class="btn ouro" href="https://www.instagram.com/atletica.gorilaz/" target="_blank" rel="noopener">Infos no Insta</a>
-    </article>
-    <article class="evento destaque" id="cav">
-      <p class="data">27 a 30/05/2027 · Governador Valadares</p>
+    <article class="evento destaque fade" id="cav">
+      <p class="data">27 a 30/05/2027 · Governador Valadares (MG)</p>
       <h3>CAV 2027</h3>
       <p>A Gorilaz vai pra Copa das Atléticas nos Vales. Quatro dias de competição, festa e torcida.</p>
       <p><b>PACOTE COMPLETO</b> à venda, com opção de parcelamento no Pix.</p>
+      <ul class="line">
+        <li><b>06/05</b> Prazo pra troca de titularidade</li>
+        <li><b>10/05</b> Inscrições esportivas</li>
+        <li><b>26/05</b> Check-in geral</li>
+        <li><b>27 a 30/05</b> CAV 2027</li>
+      </ul>
       <button class="btn ouro" type="button" onclick="document.getElementById('comissarios').showModal()">Garantir meu pacote</button>
+    </article>
+    <article class="evento fade">
+      <p class="data">Data a confirmar</p>
+      <h3>Calourada</h3>
+      <p>A confirmar. Fica de olho no Insta que logo sai novidade.</p>
+      <a class="btn linha" href="https://www.instagram.com/atletica.gorilaz/" target="_blank" rel="noopener">Acompanhar no Insta</a>
     </article>
   </div>
 </section>
 
-<section id="diretoria" class="bloco">
-  <h2>Diretoria <span>Executiva</span></h2>
-  <p class="sub">Mandato de 1 ano. Presidente: <b>Gabriele Macedo Ferreira</b>.</p>
-  <div class="chips">
-    <span>Presidência</span><span>Vice-Presidência</span><span>Secretaria</span><span>Financeiro</span><span>Esportes</span><span>Marketing</span><span>Eventos</span><span>Comercial e Produtos</span><span>Social e Integração</span>
+<section id="produtos" class="bloco">
+  <h2 class="letras">Produtos oficiais</h2>
+  <p class="sub fade">Veste a camisa do bando.</p>
+  <div class="carrossel fade">
+    <button class="seta ant" type="button" aria-label="Anterior" onclick="rolar(-1)">‹</button>
+    <div class="trilho" id="trilho"><article class="produto vazio"><div class="foto"><div class="skeleton"></div><img src="assets/img/produtos/caneca.webp" alt="Caneca oficial Gorilaz" loading="lazy" onload="this.closest('.produto').classList.remove('vazio')" onerror="this.remove()"></div><h3>Caneca</h3><p class="status">Ainda não há produto disponível</p></article><article class="produto vazio"><div class="foto"><div class="skeleton"></div><img src="assets/img/produtos/tirante.webp" alt="Tirante oficial Gorilaz" loading="lazy" onload="this.closest('.produto').classList.remove('vazio')" onerror="this.remove()"></div><h3>Tirante</h3><p class="status">Ainda não há produto disponível</p></article><article class="produto vazio"><div class="foto"><div class="skeleton"></div><img src="assets/img/produtos/camisa.webp" alt="Camisa oficial Gorilaz" loading="lazy" onload="this.closest('.produto').classList.remove('vazio')" onerror="this.remove()"></div><h3>Camisa</h3><p class="status">Ainda não há produto disponível</p></article><article class="produto vazio"><div class="foto"><div class="skeleton"></div><img src="assets/img/produtos/tube-top.webp" alt="Tube Top oficial Gorilaz" loading="lazy" onload="this.closest('.produto').classList.remove('vazio')" onerror="this.remove()"></div><h3>Tube Top</h3><p class="status">Ainda não há produto disponível</p></article><article class="produto vazio"><div class="foto"><div class="skeleton"></div><img src="assets/img/produtos/bandana.webp" alt="Bandana oficial Gorilaz" loading="lazy" onload="this.closest('.produto').classList.remove('vazio')" onerror="this.remove()"></div><h3>Bandana</h3><p class="status">Ainda não há produto disponível</p></article><article class="produto vazio"><div class="foto"><div class="skeleton"></div><img src="assets/img/produtos/short.webp" alt="Short oficial Gorilaz" loading="lazy" onload="this.closest('.produto').classList.remove('vazio')" onerror="this.remove()"></div><h3>Short</h3><p class="status">Ainda não há produto disponível</p></article></div>
+    <button class="seta prox" type="button" aria-label="Próximo" onclick="rolar(1)">›</button>
   </div>
+</section>
+
+<section id="diretoria" class="bloco escuro">
+  <h2 class="letras">Diretoria Executiva</h2>
+  <p class="sub fade">Mandato de 1 ano.</p>
+  <div class="cargos fade"><div class="cargo"><span>Presidência</span><b>Gabriele Macedo Ferreira</b></div><div class="cargo"><span>Vice-Presidência</span><b>A definir</b></div><div class="cargo"><span>Secretaria</span><b>A definir</b></div><div class="cargo"><span>Financeiro</span><b>A definir</b></div><div class="cargo"><span>Esportes</span><b>A definir</b></div><div class="cargo"><span>Marketing</span><b>A definir</b></div><div class="cargo"><span>Eventos</span><b>A definir</b></div><div class="cargo"><span>Comercial e Produtos</span><b>A definir</b></div><div class="cargo"><span>Social e Integração</span><b>A definir</b></div></div>
 </section>
 
 <section id="associe" class="bloco cta-final">
   <div class="duas">
     <div>
-      <h2>Bora pro <span>bando?</span></h2>
-      <p>Podem se associar alunos matriculados na Anhanguera Ipatinga e egressos de até 3 anos. Chama a gente no Instagram que a gente te explica tudo.</p>
-      <a class="btn ouro" href="https://www.instagram.com/atletica.gorilaz/" target="_blank" rel="noopener">@atletica.gorilaz</a>
+      <h2 class="letras">Loucos por ti, Gorilaz</h2>
+      <p class="fade">Podem se associar alunos matriculados na Anhanguera Ipatinga e egressos de até 3 anos. Chama a gente no Instagram que a gente te explica tudo.</p>
+      <a class="btn ouro fade" href="https://www.instagram.com/atletica.gorilaz/" target="_blank" rel="noopener">@atletica.gorilaz</a>
     </div>
-    <div class="card-mascote"><img src="assets/img/mascote-oculos.webp" alt="Mascote Gorilaz de óculos apontando" loading="lazy" width="900" height="900"></div>
+    <div class="card-mascote fade"><img src="assets/img/mascote-oculos.webp" alt="Mascote Gorilaz de óculos apontando" loading="lazy" width="900" height="900"></div>
   </div>
 </section>
 </main>
 
 <footer class="rodape">
   <img src="assets/img/mascote-grito.webp" alt="" loading="lazy" width="90" height="90">
+  <p class="grito">Nós somos um bando de loucos. Loucos por ti, Gorilaz!</p>
   <p>A.A.A.U. Gorilaz · Faculdade Anhanguera de Ipatinga (MG)</p>
   <p><a href="https://www.instagram.com/atletica.gorilaz/" target="_blank" rel="noopener">Instagram @atletica.gorilaz</a></p>
 </footer>
+
 <dialog id="comissarios" class="modal" onclick="if(event.target===this)this.close()">
   <div class="modal-box">
     <button class="fechar" type="button" aria-label="Fechar" onclick="this.closest('dialog').close()">×</button>
@@ -104,6 +119,6 @@
     <ul class="lista-com"><li><span><b>Abraão</b>(31) 9 9128-4437</span><a class="btn zap" href="https://wa.me/5531991284437?text=Quero%20comprar%20Pacote%20da%20CAV" target="_blank" rel="noopener">Chamar no WhatsApp</a></li><li><span><b>Andy</b>(31) 9 9363-6484</span><a class="btn zap" href="https://wa.me/5531993636484?text=Quero%20comprar%20Pacote%20da%20CAV" target="_blank" rel="noopener">Chamar no WhatsApp</a></li><li><span><b>Gabriele</b>(31) 9 7238-2328</span><a class="btn zap" href="https://wa.me/5531972382328?text=Quero%20comprar%20Pacote%20da%20CAV" target="_blank" rel="noopener">Chamar no WhatsApp</a></li></ul>
   </div>
 </dialog>
-<script>document.querySelectorAll('.nav a').forEach(a=>a.onclick=()=>document.body.classList.remove('menu-aberto'))</script>
+<script src="assets/js/main.js"></script>
 </body>
 </html>
