@@ -49,3 +49,9 @@ const n=innerWidth<700?10:18;
 for(let i=0;i<n;i++){const b=document.createElement('i');const r=Math.random;
 b.style.cssText=`left:${r()*100}%;--s:${34+r()*26}px;--d:${9+r()*9}s;--a:${-r()*18}s;--x:${(r()-.5)*120}px;--r:${(r()<.5?-1:1)*(180+r()*360)}deg`;c.appendChild(b)}
 document.body.appendChild(c)})();
+
+// Menu acompanha a seção atual
+(()=>{const links=[...nav.querySelectorAll('a:not(.nav-cav)')];const secs=links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+let atual=null;function marcar(){const y=innerHeight*.35;let s=null;for(const sec of secs){if(sec.getBoundingClientRect().top<=y)s=sec}
+if(s===atual)return;atual=s;links.forEach(a=>{const on=s&&a.getAttribute('href')==='#'+s.id;a.classList.toggle('ativo',on);if(on&&nav.scrollWidth>nav.clientWidth)nav.scrollTo({left:a.offsetLeft-nav.clientWidth/2+a.offsetWidth/2,behavior:'smooth'})})}
+addEventListener('scroll',marcar,{passive:true});marcar()})();
