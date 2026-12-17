@@ -15,5 +15,26 @@ document.querySelectorAll('.letras,.fade').forEach(el=>obs.observe(el));
 const nav=document.getElementById('nav'),lugar=document.getElementById('navLugar');
 new IntersectionObserver(([e])=>{nav.classList.toggle('flutuante',!e.isIntersecting&&e.boundingClientRect.top<0)}).observe(lugar);
 
-// Carrossel
-function rolar(d){const t=document.getElementById('trilho');t.scrollBy({left:d*t.querySelector('.produto').offsetWidth*1.05,behavior:'smooth'})}
+// Carrossel infinito
+const trilho=document.getElementById('trilho');let ocupado=false;
+function passo(){const c=trilho.children[0];return c.offsetWidth+parseFloat(getComputedStyle(trilho).gap||0)}
+function rolar(d){
+  if(ocupado)return;ocupado=true;const w=passo();
+  if(d>0){
+    trilho.style.transition='transform .45s ease';trilho.style.transform=`translateX(${-w}px)`;
+    setTimeout(()=>{trilho.style.transition='none';trilho.appendChild(trilho.firstElementChild);trilho.style.transform='none';ocupado=false},460);
+  }else{
+    trilho.style.transition='none';trilho.prepend(trilho.lastElementChild);trilho.style.transform=`translateX(${-w}px)`;
+    requestAnimationFrame(()=>requestAnimationFrame(()=>{trilho.style.transition='transform .45s ease';trilho.style.transform='none'}));
+    setTimeout(()=>{ocupado=false},460);
+  }
+}
+let x0=null;
+trilho.addEventListener('pointerdown',e=>{x0=e.clientX});
+trilho.addEventListener('pointerup',e=>{if(x0===null)return;const dx=e.clientX-x0;x0=null;if(Math.abs(dx)>40){rolar(dx<0?1:-1);trilho.dataset.arrastou='1';setTimeout(()=>delete trilho.dataset.arrastou,50)}});
+
+// Imagem em tela cheia
+trilho.addEventListener('click',e=>{
+  if(trilho.dataset.arrastou)return;const img=e.target.closest('.produto:not(.vazio)')?.querySelector('img');if(!img)return;
+  const z=document.getElementById('zoomImg');z.src=img.src;z.alt=img.alt;document.getElementById('zoom').showModal();
+});

@@ -129,3 +129,25 @@ button.btn{border:0;cursor:pointer;font-family:inherit}
 .lista-com li{display:flex;justify-content:space-between;align-items:center;gap:.8rem;flex-wrap:wrap;background:rgba(0,0,0,.25);padding:.8rem 1rem;border-radius:14px}
 .lista-com span{display:flex;flex-direction:column}
 .zap{background:#25d366;color:#08210f;padding:.6rem 1rem;font-size:.8rem}
+/* carrossel infinito: 4 por vez */
+.carrossel{overflow:hidden;padding:0 .2rem}
+.trilho{overflow:visible;scroll-snap-type:none;touch-action:pan-y;will-change:transform}
+.produto{flex:0 0 calc((100% - 3*1.2rem)/4)}
+.produto:not(.vazio) .foto{cursor:zoom-in}
+.seta{top:38%}.ant{left:4px}.prox{right:4px}
+.comprar{margin-top:1.5rem;text-align:center}
+.comprar .zap{font-size:.95rem;padding:.9rem 1.6rem}
+.botoes{display:flex;flex-wrap:wrap;gap:.8rem}
+.modal-box .line{margin-top:1rem}
+.modal-box h4{font-family:"Bebas Neue";font-size:1.6rem;color:var(--ouro);letter-spacing:1px;margin:.5rem 0}
+.atracoes{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem}
+.atracao{position:relative;aspect-ratio:1;border-radius:12px;overflow:hidden;display:grid;place-items:center;background:#3a0a12}
+.atracao .skeleton{display:block}
+.atracao span{position:relative;font-weight:800;font-size:.85rem;color:var(--ouro)}
+.modal{max-height:90vh}
+.zoom{border:0;padding:0;background:transparent;max-width:96vw;max-height:96vh;margin:auto;cursor:zoom-out}
+.zoom::backdrop{background:rgba(0,0,0,.9)}
+.zoom img{max-width:96vw;max-height:92vh;object-fit:contain;border-radius:12px}
+.zoom .fechar{position:fixed;top:1rem;right:1.2rem}
+@media (max-width:900px){.produto{flex-basis:calc((100% - 1.2rem)/2)}}
+@media (max-width:700px){.seta{display:block;width:36px;height:36px;font-size:1.4rem}}
