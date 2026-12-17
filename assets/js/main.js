@@ -42,3 +42,10 @@ trilho.addEventListener('click',e=>{
 // Reflexo do escudo segue o mouse
 const esc=document.getElementById('escudo');
 if(esc)esc.addEventListener('pointermove',e=>{const r=esc.getBoundingClientRect();esc.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');esc.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%')});
+
+// Chuva de banana da terra
+(()=>{const c=document.createElement('div');c.className='chuva';c.setAttribute('aria-hidden','true');
+const n=innerWidth<700?10:18;
+for(let i=0;i<n;i++){const b=document.createElement('i');const r=Math.random;
+b.style.cssText=`left:${r()*100}%;--s:${34+r()*26}px;--d:${9+r()*9}s;--a:${-r()*18}s;--x:${(r()-.5)*120}px;--r:${(r()<.5?-1:1)*(180+r()*360)}deg`;c.appendChild(b)}
+document.body.appendChild(c)})();
