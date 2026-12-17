@@ -57,15 +57,14 @@
     <article class="evento destaque fade" id="cav">
       <p class="data">27 a 30/05/2027 · Governador Valadares (MG)</p>
       <h3>CAV 2027</h3>
-      <p>A Gorilaz vai pra Copa das Atléticas nos Vales. Quatro dias de competição, festa e torcida.</p>
-      <p><b>PACOTE COMPLETO</b> à venda, com opção de parcelamento no Pix.</p>
       <ul class="line">
-        <li><b>06/05</b> Prazo pra troca de titularidade</li>
-        <li><b>10/05</b> Inscrições esportivas</li>
-        <li><b>26/05</b> Check-in geral</li>
-        <li><b>27 a 30/05</b> CAV 2027</li>
+        <li><b>27 a 30/05</b> 4 Arenas</li>
+        <li><b>27 a 29/05</b> 3 Noturnas</li>
       </ul>
-      <button class="btn ouro" type="button" onclick="document.getElementById('comissarios').showModal()">Garantir meu pacote</button>
+      <div class="botoes">
+        <button class="btn ouro" type="button" onclick="document.getElementById('comissarios').showModal()">Garantir meu pacote</button>
+        <button class="btn linha" type="button" onclick="document.getElementById('cavDetalhes').showModal()">Ver mais detalhes</button>
+      </div>
     </article>
     <article class="evento fade">
       <p class="data">Data a confirmar</p>
@@ -84,6 +83,7 @@
     <div class="trilho" id="trilho"><article class="produto vazio"><div class="foto"><div class="skeleton"></div><img src="assets/img/produtos/caneca.webp" alt="Caneca oficial Gorilaz" loading="lazy" onload="this.closest('.produto').classList.remove('vazio')" onerror="this.remove()"></div><h3>Caneca</h3><p class="status">Ainda não há produto disponível</p></article><article class="produto vazio"><div class="foto"><div class="skeleton"></div><img src="assets/img/produtos/tirante.webp" alt="Tirante oficial Gorilaz" loading="lazy" onload="this.closest('.produto').classList.remove('vazio')" onerror="this.remove()"></div><h3>Tirante</h3><p class="status">Ainda não há produto disponível</p></article><article class="produto vazio"><div class="foto"><div class="skeleton"></div><img src="assets/img/produtos/camisa.webp" alt="Camisa oficial Gorilaz" loading="lazy" onload="this.closest('.produto').classList.remove('vazio')" onerror="this.remove()"></div><h3>Camisa</h3><p class="status">Ainda não há produto disponível</p></article><article class="produto vazio"><div class="foto"><div class="skeleton"></div><img src="assets/img/produtos/tube-top.webp" alt="Tube Top oficial Gorilaz" loading="lazy" onload="this.closest('.produto').classList.remove('vazio')" onerror="this.remove()"></div><h3>Tube Top</h3><p class="status">Ainda não há produto disponível</p></article><article class="produto vazio"><div class="foto"><div class="skeleton"></div><img src="assets/img/produtos/bandana.webp" alt="Bandana oficial Gorilaz" loading="lazy" onload="this.closest('.produto').classList.remove('vazio')" onerror="this.remove()"></div><h3>Bandana</h3><p class="status">Ainda não há produto disponível</p></article><article class="produto vazio"><div class="foto"><div class="skeleton"></div><img src="assets/img/produtos/short.webp" alt="Short oficial Gorilaz" loading="lazy" onload="this.closest('.produto').classList.remove('vazio')" onerror="this.remove()"></div><h3>Short</h3><p class="status">Ainda não há produto disponível</p></article></div>
     <button class="seta prox" type="button" aria-label="Próximo" onclick="rolar(1)">›</button>
   </div>
+  <div class="comprar fade"><a class="btn zap" href="https://wa.me/5531971932127?text=Quero%20comprar%20produtos%20da%20Gorilaz" target="_blank" rel="noopener">Comprar produtos no WhatsApp</a></div>
 </section>
 
 <section id="diretoria" class="bloco escuro">
@@ -118,6 +118,31 @@
     <p>Fala com um dos nossos comissários e garante o seu:</p>
     <ul class="lista-com"><li><span><b>Abraão</b>(31) 9 9128-4437</span><a class="btn zap" href="https://wa.me/5531991284437?text=Quero%20comprar%20Pacote%20da%20CAV" target="_blank" rel="noopener">Chamar no WhatsApp</a></li><li><span><b>Andy</b>(31) 9 9363-6484</span><a class="btn zap" href="https://wa.me/5531993636484?text=Quero%20comprar%20Pacote%20da%20CAV" target="_blank" rel="noopener">Chamar no WhatsApp</a></li><li><span><b>Gabriele</b>(31) 9 7238-2328</span><a class="btn zap" href="https://wa.me/5531972382328?text=Quero%20comprar%20Pacote%20da%20CAV" target="_blank" rel="noopener">Chamar no WhatsApp</a></li></ul>
   </div>
+</dialog>
+<dialog id="cavDetalhes" class="modal" onclick="if(event.target===this)this.close()">
+  <div class="modal-box">
+    <button class="fechar" type="button" aria-label="Fechar" onclick="this.closest('dialog').close()">×</button>
+    <h3>CAV 2027</h3>
+    <p>Copa das Atléticas nos Vales · Governador Valadares (MG)</p>
+    <ul class="line">
+      <li><b>06/05</b> Prazo pra troca de titularidade</li>
+      <li><b>10/05</b> Inscrições esportivas</li>
+      <li><b>12/05</b> Sorteio do chaveamento</li>
+      <li><b>26/05</b> Check-in geral</li>
+      <li><b>27 a 30/05</b> 4 Arenas</li>
+      <li><b>27 a 29/05</b> 3 Noturnas</li>
+    </ul>
+    <h4>Atrações</h4>
+    <div class="atracoes">
+      <div class="atracao"><div class="skeleton"></div><span>Em breve</span></div>
+      <div class="atracao"><div class="skeleton"></div><span>Em breve</span></div>
+      <div class="atracao"><div class="skeleton"></div><span>Em breve</span></div>
+    </div>
+  </div>
+</dialog>
+<dialog id="zoom" class="zoom" onclick="this.close()">
+  <button class="fechar" type="button" aria-label="Fechar">×</button>
+  <img id="zoomImg" alt="">
 </dialog>
 <script src="assets/js/main.js"></script>
 </body>
