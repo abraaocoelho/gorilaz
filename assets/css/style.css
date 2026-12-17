@@ -95,7 +95,8 @@ button.btn{border:0;cursor:pointer;font-family:inherit}
 .trilho::-webkit-scrollbar{display:none}
 .produto{flex:0 0 clamp(220px,28vw,300px);scroll-snap-align:start;background:var(--vinho2);border:2px solid var(--ouro);border-radius:20px;overflow:hidden}
 .produto .foto{position:relative;aspect-ratio:1;background:var(--creme)}
-.produto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.produto img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.produto .foto{background:#120a0b}
 .produto h3{font-size:1.8rem;color:var(--ouro);padding:.8rem 1rem 0}
 .status{display:none;padding:0 1rem 1rem;font-size:.85rem;opacity:.8}
 .produto.vazio .status{display:block}
