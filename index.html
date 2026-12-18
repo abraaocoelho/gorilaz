@@ -25,7 +25,10 @@
 
 <main>
 <section id="inicio" class="hero hv is-playing" aria-label="Atlética Gorilaz">
-  <video class="hv-video" id="heroVideo" src="assets/img/gorilaz-hero.mp4" poster="" autoplay muted playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>
+  <video class="hv-video" id="heroVideo" autoplay muted playsinline preload="auto" aria-hidden="true" tabindex="-1">
+    <source src="assets/img/gorilaz-hero-9x16.mp4" media="(max-width: 640px)" type="video/mp4">
+    <source src="assets/img/gorilaz-hero.mp4" type="video/mp4">
+  </video>
   <div class="hero-txt hv-content">
     <p class="tag">A.A.A.U. Gorilaz · Anhanguera Ipatinga</p>
     <h1>Nós somos um bando de loucos</h1>

@@ -263,11 +263,14 @@ section[id],article[id]{scroll-margin-top:50px}
 .hv.is-playing .hv-content{opacity:0;transform:translateX(-32px);pointer-events:none}
 .hv.is-done .hv-content{opacity:1;transform:none}
 .hv-call{background:#fff;color:var(--vinho)}
-@media (max-width:900px){
-  .hero.hv{display:block;min-height:0;padding:0 0 2.5rem;text-align:center;background:#5c0710}
-  .hv-video{position:relative;inset:auto;display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center}
-  .hv-content{margin:0 auto;padding:1.5rem 6vw 0}
+@media (max-width:640px){
+  .hero.hv{display:block;min-height:100svh;padding:0;text-align:center;background:#6a0812 url(../img/gorilaz-hero-poster-9x16.webp) center/cover}
+  .hv-video{object-position:center}
+  .hv-content{display:flex;flex-direction:column;min-height:100svh;max-width:none;padding:5.5rem 6vw 6.5rem;padding-bottom:calc(6.5rem + 50px)}
+  .hv h1{font-size:clamp(2.2rem,10vw,3rem)}
+  .hv-content>p:not(.tag){font-size:.95rem;margin-inline:auto}
+  .hv .ctas{margin-top:auto;display:grid;grid-template-columns:1fr 1fr;gap:.6rem}.hv-call{grid-column:1/-1}
+  .hv .btn{text-align:center;padding:.8rem 1rem;font-size:.85rem}
   .hv.is-playing .hv-content{transform:translateY(16px)}
-  .hv .ctas{gap:.6rem}.hv .btn{padding:.7rem 1.2rem;font-size:.8rem}
 }
 @media (prefers-reduced-motion:reduce){.hv-content{transition:none}}
