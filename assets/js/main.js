@@ -77,5 +77,3 @@ hero.addEventListener('click',e=>{if(hero.classList.contains('is-playing')&&!e.t
 if(reduz){v.removeAttribute('autoplay');v.pause();hero.classList.remove('is-playing');mostra();b.textContent='Chamar o gorila';v.readyState>=1?fim():v.addEventListener('loadedmetadata',fim)}
 else{toca();setTimeout(()=>{if(hero.classList.contains('is-playing')&&v.paused&&v.currentTime===0){fim();mostra()}},3000)}})();
 
-(()=>{const c=document.getElementById('heroBlur'),v=document.getElementById('heroVideo');if(!c||!v)return;const x=c.getContext('2d'),mq=matchMedia('(min-width:1500px)');let t=0;
-const f=n=>{requestAnimationFrame(f);if(!mq.matches||n-t<66||v.readyState<2)return;t=n;try{x.drawImage(v,0,0,48,27)}catch(e){}};requestAnimationFrame(f)})();
