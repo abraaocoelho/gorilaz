@@ -65,3 +65,14 @@ addEventListener('scroll',marcar,{passive:true});marcar()})();
 
 // Eventos <-> CAV 2027 a cada 5s
 (()=>{const ev=document.getElementById('navEv');if(ev)setInterval(()=>ev.classList.toggle('cav'),5000)})();
+
+/* Hero em vídeo: toca ao abrir, conteúdo entra no fim, botão "Chamar o gorila" repete */
+(()=>{const hero=document.getElementById('inicio'),v=document.getElementById('heroVideo'),b=document.getElementById('callGorilla');if(!v)return;
+const reduz=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fim=()=>{if(isFinite(v.duration))v.currentTime=Math.max(v.duration-.05,0)};
+const mostra=()=>{hero.classList.remove('is-playing');hero.classList.add('is-done');b.textContent='Chamar o gorila de novo'};
+const toca=()=>{hero.classList.remove('is-done');hero.classList.add('is-playing');v.currentTime=0;v.play().catch(()=>{fim();mostra()})};
+v.addEventListener('ended',mostra);b.addEventListener('click',toca);
+hero.addEventListener('click',e=>{if(hero.classList.contains('is-playing')&&!e.target.closest('a,button')){v.pause();fim();mostra()}});
+if(reduz){v.removeAttribute('autoplay');v.pause();hero.classList.remove('is-playing');mostra();b.textContent='Chamar o gorila';v.readyState>=1?fim():v.addEventListener('loadedmetadata',fim)}
+else{toca();setTimeout(()=>{if(hero.classList.contains('is-playing')&&v.paused&&v.currentTime===0){fim();mostra()}},3000)}})();
