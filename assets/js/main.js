@@ -39,9 +39,16 @@ trilho.addEventListener('click',e=>{
   const z=document.getElementById('zoomImg');z.src=img.src;z.alt=img.alt;document.getElementById('zoom').showModal();
 });
 
-// Reflexo do escudo segue o mouse
-const esc=document.getElementById('escudo');
-if(esc)esc.addEventListener('pointermove',e=>{const r=esc.getBoundingClientRect();esc.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');esc.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%')});
+// Reflective card: tilt 3D, holografico e glare (mouse, toque e giroscopio)
+(()=>{const e=document.getElementById('escudo');if(!e||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+const MAX=14;function set(nx,ny){e.style.setProperty('--ry',(nx*MAX).toFixed(2)+'deg');e.style.setProperty('--rx',(-ny*MAX).toFixed(2)+'deg');e.style.setProperty('--mx',(50+nx*50)+'%');e.style.setProperty('--my',(50+ny*50)+'%');e.style.setProperty('--px',(50+nx*40)+'%');e.style.setProperty('--py',(50+ny*40)+'%');e.style.setProperty('--ang',(115+nx*40)+'deg')}
+function mov(ev){const r=e.getBoundingClientRect();set(Math.max(-1,Math.min(1,(ev.clientX-r.left)/r.width*2-1)),Math.max(-1,Math.min(1,(ev.clientY-r.top)/r.height*2-1)))}
+e.addEventListener('pointerenter',()=>e.classList.add('ativo'));e.addEventListener('pointermove',mov);
+e.addEventListener('pointerleave',()=>{e.classList.remove('ativo');set(0,0)});
+let gyro=false;function ori(ev){if(ev.gamma==null)return;gyro=true;set(Math.max(-1,Math.min(1,ev.gamma/30)),Math.max(-1,Math.min(1,(ev.beta-45)/30)));e.style.setProperty('--holo','.35')}
+if('DeviceOrientationEvent'in window){if(typeof DeviceOrientationEvent.requestPermission==='function'){e.addEventListener('click',()=>DeviceOrientationEvent.requestPermission().then(r=>{if(r==='granted')addEventListener('deviceorientation',ori)}).catch(()=>{}),{once:true})}else addEventListener('deviceorientation',ori)}
+let t=0;(function idle(){if(!e.classList.contains('ativo')&&!gyro){t+=.012;set(Math.sin(t)*.35,Math.cos(t*.8)*.25)}requestAnimationFrame(idle)})();
+})();
 
 // Chuva de banana da terra
 (()=>{const c=document.createElement('div');c.className='chuva';c.setAttribute('aria-hidden','true');

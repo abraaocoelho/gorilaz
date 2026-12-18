@@ -242,3 +242,15 @@ section[id],article[id]{scroll-margin-top:50px}
 .nav a.nav-ev.cav:not(.ativo){color:var(--ouro);box-shadow:inset 0 0 0 1px rgba(245,184,33,.8),0 0 14px rgba(245,184,33,.35)}
 .nav a.nav-ev.cav::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,236,170,.45) 50%,transparent 70%);background-size:250% 100%;animation:brilhoCav 2.5s ease-in-out infinite;pointer-events:none}
 @media (max-width:700px){.nav.flutuante a.nav-ev{order:-1}}
+
+/* reflective card completo: tilt 3D + holografico + glare */
+.escudo-palco{justify-self:center;width:100%;max-width:460px;perspective:900px}
+.escudo{transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.9,.3,1);will-change:transform;max-width:none}
+.escudo.ativo{transition:transform .08s linear}
+.escudo::after{display:none}
+.escudo .holo,.escudo .glare{position:absolute;inset:0;border-radius:50%;pointer-events:none;z-index:2}
+.escudo .holo{mix-blend-mode:color-dodge;opacity:var(--holo,.18);background:linear-gradient(var(--ang,115deg),transparent 20%,rgba(255,80,120,.55) 32%,rgba(255,210,60,.6) 40%,rgba(80,255,170,.5) 48%,rgba(80,170,255,.55) 56%,rgba(200,90,255,.5) 64%,transparent 76%);background-size:220% 220%;background-position:var(--px,50%) var(--py,50%);transition:opacity .4s}
+.escudo .glare{mix-blend-mode:overlay;background:radial-gradient(circle at var(--mx,30%) var(--my,20%),rgba(255,255,255,.85),rgba(255,255,255,.25) 22%,transparent 55%);opacity:var(--glare,.45)}
+.escudo:hover{--holo:.42;--glare:.8}
+@media (max-width:900px){.escudo-palco{max-width:320px;order:-1}}
+@media (prefers-reduced-motion:reduce){.escudo{transform:none!important}}
