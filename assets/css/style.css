@@ -276,3 +276,7 @@ section[id],article[id]{scroll-margin-top:50px}
   .hv.is-playing::after{opacity:0}
 }
 @media (prefers-reduced-motion:reduce){.hv-content{transition:none}}
+/* bananas só caem depois da animação do gorila */
+.chuva{transition:opacity .8s}
+body:has(.hv.is-playing) .chuva{opacity:0}
+body:has(.hv.is-playing) .chuva i{animation-play-state:paused}
